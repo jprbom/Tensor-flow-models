@@ -44,7 +44,7 @@
     "karma-typescript-es6-transform": "^5.5.1",
     "postcss": "^8.2.1",
     "rimraf": "~3.0.2",
-    "rollup": "~2.44.0",
+    "rollup": "~2.80.0",
     "rollup-plugin-terser": "~7.0.2",
     "rollup-plugin-visualizer": "~5.3.0",
     "rollup-plugin-uglify": "~6.0.4",
